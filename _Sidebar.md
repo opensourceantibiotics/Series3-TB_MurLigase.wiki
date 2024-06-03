@@ -1,4 +1,4 @@
-## Background
+# Background
 [[Origins of this Project]]
  
 [[Story So Far]]
@@ -7,16 +7,16 @@
  
 [[Sources of Data]]
   
-## Synthetic Chemistry
+# Synthetic Chemistry
 [[Summary of Chemical Approaches to this Series]]
  
-## Structure-Activity Relationships
+# Structure-Activity Relationships
  
 [[First Set of Compounds - MurLigase Activity]]
  
 [[First Set of Compounds - Microbiology]]
   
-## Miscellaneous
+# Miscellaneous
 [[Funding]]
 
 [[Team Members]]
