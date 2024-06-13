@@ -5,3 +5,8 @@ Building on the promising data from the Mur Ligase project, [Dr. Guilherme Ferna
 Tuberculosis (TB) has plagued humanity for over 11,000 years and continues to be a significant global public health threat. Despite advances in medicine and healthcare, TB has reclaimed its position as the deadliest infectious disease in the world, following the temporary rise of COVID-19.
 
 The Open Source Antibiotics project takes a unique approach to discovering new antibiotics. Guided by open-source principles, all research and data are shared openly, inviting contributions from anyone interested in advancing this critical work.
+
+![image](https://github.com/opensourceantibiotics/Series3-TB_MurLigase/assets/129505778/43ee04e7-4d74-4381-8f7d-44019126725e)  
+<p align="center">
+PROJECT OVERVIEW
+</p>
