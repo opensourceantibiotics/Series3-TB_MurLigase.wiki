@@ -15,6 +15,8 @@
 [[First Set of Compounds - MurLigase Activity]]
  
 [[First Set of Compounds - Microbiology]]
+
+[[Solubility Data]]
   
 # Miscellaneous
 [[Funding]]
